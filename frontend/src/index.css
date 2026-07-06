@@ -1,0 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@500;600&display=swap');
+@import "tailwindcss";
+
+:root {
+  --ink: #0E1B2B;
+  --ink-soft: #56708C;
+  --bg: #F2F6FA;
+  --surface: #FFFFFF;
+  --line: #DCE6EF;
+  --chrome: #0E1B2B;
+  --chrome-soft: #16304C;
+  --cyan: #4FC3E8;
+  --amber: #F2A93B;
+  --amber-soft: #FDF0DC;
+  --green: #3FAE83;
+  --green-soft: #E1F3EC;
+  --red: #E8604A;
+  --red-soft: #FBE4DE;
+}
+
+* { box-sizing: border-box; }
+html, body, #root { height: 100%; margin: 0; }
+body { font-family: 'Inter', sans-serif; background: var(--bg); color: var(--ink); }
+.font-display { font-family: 'Sora', sans-serif; }
+.font-mono { font-family: 'IBM Plex Mono', monospace; }
+
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-thumb { background: #C7D6E2; border-radius: 8px; }
+::-webkit-scrollbar-track { background: transparent; }
